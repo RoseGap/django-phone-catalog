@@ -1,0 +1,11 @@
+id;name;price;image;release_date;lte_exists
+1;iPhone X;79990;https://cdn.techradar.com/phones/apple-iphone-x.jpg;2017-11-03;+
+2;Samsung Galaxy S10;74990;https://cdn.techradar.com/phones/samsung-galaxy-s10.jpg;2019-03-08;+
+3;Xiaomi Mi 9;39990;https://cdn.techradar.com/phones/xiaomi-mi-9.jpg;2019-02-20;+
+4;Google Pixel 4;69990;https://cdn.techradar.com/phones/google-pixel-4.jpg;2019-10-24;+
+5;OnePlus 7 Pro;58990;https://cdn.techradar.com/phones/oneplus-7-pro.jpg;2019-05-14;+
+6;Nokia 3310;2990;https://cdn.techradar.com/phones/nokia-3310.jpg;2017-02-26;-
+7;iPhone 11;99990;https://cdn.techradar.com/phones/apple-iphone-11.jpg;2019-09-20;+
+8;Samsung Galaxy Note 10;84990;https://cdn.techradar.com/phones/samsung-galaxy-note-10.jpg;2019-08-23;+
+9;Huawei P30 Pro;69990;https://cdn.techradar.com/phones/huawei-p30-pro.jpg;2019-03-26;+
+10;Sony Xperia 1;62990;https://cdn.techradar.com/phones/sony-xperia-1.jpg;2019-05-30;+
